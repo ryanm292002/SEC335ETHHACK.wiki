@@ -40,7 +40,13 @@ Passive recon is the process of gathering information about a target system or n
 - Uses data mining to provide information about any website on the www. 
 - provides good network information, ssl/ cert information and a good general background of the site
 
-- Metagoofil 
+##  Metagoofil 
+- Another Linux info gathering tool
+- extracts all metadata information from public documents available on websites
+- Generates report based on extraction with usernames, software versions and server/machine names
+
+- python command run with: <br>
+`python metagoofil.py`
 
 
 
