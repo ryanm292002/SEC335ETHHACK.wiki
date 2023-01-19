@@ -4,10 +4,37 @@ Passive recon is the process of gathering information about a target system or n
 
 ### PASSIVE RECON TOOLS
 - TheHarvester
-Tool that comes default with Kali. CLI tool to query search engines and DNS 
-There are also updated versions available on github
-Can be used to find emails connected to a domain ex:
-`theharvester -d kali.org -l 200 -b bing `(this queries bing search engine to find emails conencted to the kali.org domain) 
+- Tool that comes default with Kali. CLI tool to query search engines and DNS for info
+-There are also updated versions available on github
+- Can be used to find emails connected to a domain ex:
+- `theharvester -d kali.org -l 200 -b bing `(this queries bing search engine to find emails conencted to the kali.org domain) 
+
+`- Usage: theharvester options `
+
+       `-d: Domain to search or company name`
+       `-b: data source: baidu, bing, bingapi, dogpile, google, googleCSE,`
+                        `googleplus, google-profiles, linkedin, pgp, twitter, vhost, `
+                        `virustotal, threatcrowd, crtsh, netcraft, yahoo, all`
+
+       `-s: start in result number X (default: 0)`
+       `-v: verify host name via dns resolution and search for virtual hosts`
+       `-f: save the results into an HTML and XML file (both)`
+       `-n: perform a DNS reverse query on all ranges discovered`
+       `-c: perform a DNS brute force for the domain name`
+       `-t: perform a DNS TLD expansion discovery`
+       `-e: use this DNS server`
+       `-p: port scan the detected hosts and check for Takeovers (80, 443, 22, 21, 8080)`
+       `-l: limit the number of results to work with(bing goes from 50 to 50 results,`
+            `google 100 to 100, and pgp doesn't use this option)`
+       `-h: use SHODAN database to query discovered hosts`
+
+`Examples:`
+        `theharvester -d microsoft.com -l 500 -b google -h myresults.html`
+        `theharvester -d microsoft.com -b pgp`
+        `theharvester -d microsoft -l 200 -b linkedin`
+        `theharvester -d apple.com -b googleCSE -l 500 -s 300`
+
+
 
 
 - Netcraft
