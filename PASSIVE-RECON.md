@@ -35,9 +35,11 @@ Passive recon is the process of gathering information about a target system or n
         `theharvester -d apple.com -b googleCSE -l 500 -s 300`
 
 
+## Netcraft
+- https://sitereport.netcraft.com/
+- Uses data mining to provide information about any website on the www. 
+- provides good network information, ssl/ cert information and a good general background of the site
 
-
-- Netcraft
 - Metagoofil 
 
 
