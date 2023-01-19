@@ -6,6 +6,15 @@ Passive recon is the process of gathering information about a target system or n
 ##  TheHarvester
 - Tool that comes default with Kali. CLI tool to query search engines and DNS for info
 -There are also updated versions available on github
+
+- start on kali:<br> 
+`theharvester`
+
+- alt way to run or on other Os:
+`git clone https://github.com/laramies/theHarvester.git`<br>
+`cd theHarvester`<br>
+`sudo python ./theHarvester.py`<br>
+
 - Can be used to find emails connected to a domain ex:
 - `theharvester -d kali.org -l 200 -b bing `(this queries bing search engine to find emails conencted to the kali.org domain) 
 
@@ -45,8 +54,14 @@ Passive recon is the process of gathering information about a target system or n
 - extracts all metadata information from public documents available on websites
 - Generates report based on extraction with usernames, software versions and server/machine names
 
-- python command run with: <br>
+- Install with:<br>
+`git clone https://github.com/laramies/metagoofil.git`
+`cd metagoofil`
+- python command to run tool with: <br>
 `python metagoofil.py`
+
+examples of usage, extracts files called micro.html: 
+`python metagoofil.py -d microsoft.com -l 20 -f all -o micro.html -t micro-files`
 
 
 
