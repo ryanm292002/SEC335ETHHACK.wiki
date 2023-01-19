@@ -62,3 +62,4 @@ Passive recon is the process of gathering information about a target system or n
 
 examples of usage, extracts files called micro.html: 
 `python metagoofil.py -d microsoft.com -l 20 -f all -o micro.html -t micro-files`
+
