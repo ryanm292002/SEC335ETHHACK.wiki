@@ -14,6 +14,10 @@ FPING
 
 - `sudo fping -g 10.0.5.2 10.0.5.50 -q -a`
 
+- -g = generate target list from netmask or starting and ending ip
+- -q = quiet, just set final exit status
+- -a = show systems that are alive
+
 
 # reflection 
 
