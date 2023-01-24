@@ -8,6 +8,7 @@ NMAP
 
 - awk - looks for lines that end in Up, prints the second item in the line which would be the ip in the case of the line above
 
+- -sp = 
 FPING
 
 - put sudo in front
