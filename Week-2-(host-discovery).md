@@ -25,4 +25,7 @@ FPING
 # reflection 
 
 Learn the cut command : could definitely help with filtering down grep even more
-awk - similar to grep with cut, searches for whatever you specify
+awk - similar to grep with cut, searches for whatever you specify, try learning this aswell
+
+Definitely need a refresh of the format of doing one liners and such
+there are tons of other options for both fping and nmap, if I just know the important ones atleast it will save me a ton of time from having to go and look up the syntax every time I do host discovery. 
