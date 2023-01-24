@@ -4,12 +4,13 @@ NMAP
 
 `nmap 10.0.5.2-50 -sP -oG - | awk '/Up$/{print $2}`
 
-- oG - grepable the out put 
+- oG - output is put in a grepable format (also help with awk)
 
 - awk - looks for lines that end in Up, prints the second item in the line which would be the ip in the case of the line above
 
-- -sp = 
-FPING
+- -sP = skip port scan 
+
+
 
 - put sudo in front
 
