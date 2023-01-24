@@ -11,6 +11,7 @@ NMAP
 - -sP = skip port scan 
 
 
+FPING 
 
 - put sudo in front
 
