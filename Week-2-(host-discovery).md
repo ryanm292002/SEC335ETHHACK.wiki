@@ -10,6 +10,8 @@ NMAP
 
 - -sP = skip port scan 
 
+![image](https://user-images.githubusercontent.com/71150667/214711875-76365165-fa02-4c68-8ba6-3cd9f3e53a50.png)
+
 
 FPING 
 
@@ -20,6 +22,9 @@ FPING
 - -g = generate target list from netmask or starting and ending ip
 - -q = quiet, just set final exit status
 - -a = show systems that are alive
+
+![image](https://user-images.githubusercontent.com/71150667/214712292-74161aa8-0a70-42c3-8cae-e14ccc42ba52.png)
+
 
 
 # reflection 
