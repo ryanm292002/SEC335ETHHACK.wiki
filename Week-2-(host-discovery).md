@@ -24,6 +24,7 @@ FPING
 - -a = show systems that are alive
 
 ![image](https://user-images.githubusercontent.com/71150667/214712292-74161aa8-0a70-42c3-8cae-e14ccc42ba52.png)
+(https://saleem.host.cs.st-andrews.ac.uk/software/fping-saleem/fping.pdf)
 
 
 
