@@ -35,3 +35,5 @@ awk - similar to grep with cut, searches for whatever you specify, try learning 
 
 Definitely need a refresh of the format of doing one liners and such
 there are tons of other options for both fping and nmap, if I just know the important ones atleast it will save me a ton of time from having to go and look up the syntax every time I do host discovery. 
+
+fping differs from ping in the fact you can do alot more with fping. fpings main draw is being able to ping multiple hosts at a time either hosts you give or from a text file. fping is meant to be parsed through so itll be alot easier to organize through the results rather than with ping. 
