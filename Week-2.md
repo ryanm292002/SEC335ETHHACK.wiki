@@ -1,4 +1,4 @@
-# Technical (commands & such) 
+# Activity 2.1 -Host Discovery Technical
 
 NMAP
 
@@ -26,11 +26,23 @@ FPING
 ![image](https://user-images.githubusercontent.com/71150667/214712292-74161aa8-0a70-42c3-8cae-e14ccc42ba52.png)
 (https://saleem.host.cs.st-andrews.ac.uk/software/fping-saleem/fping.pdf)
 
-# 2.2 technical
-aa
+# 2.1 Lab Technical
+- /dev/tcp/*variable*/*variable*
+
+- NMAP:
+- `sudo nmap  10.0.5.31 -p 3389` #scan single port
+
+- `sudo nmap 10.0.5.31` will SYN scan 80/443 then 1000 popular ports
+
+- sudo nmap vs nmap = no sudo will prevent a ping/icmp packet from being sent
+
+-nmap -Pn = only port scan no host discovery
 
 
-# 2.1 reflection
+
+# 2.2 Lab Technical
+
+# Activity 2.1 reflection
 
 Learn the cut command : could definitely help with filtering down grep even more
 awk - similar to grep with cut, searches for whatever you specify, try learning this aswell
