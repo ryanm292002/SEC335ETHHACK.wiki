@@ -1,7 +1,7 @@
 
 ***
 
-# DNS Enumeration class lab
+# DNS Enumeration class activity
 - link to bash port scanner based on net prefix : https://github.com/ryanm292002/SEC335ETHHACK/blob/main/week3/portscanner.sh
 
 - `nslookup 10.0.5.21 10.0.5.22` 1st ip is the host, 2nd is the dns server
