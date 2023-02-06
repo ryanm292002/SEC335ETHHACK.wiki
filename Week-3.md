@@ -32,3 +32,10 @@ https://github.com/ryanm292002/SEC335ETHHACK/blob/main/week3/dns-resolver.sh
 
 # DNS enumeration reflection
 for ((i=1;i<=254;i++)); try to understand this part of the bash script more. A loop for 254 ips but what does the i=1 and i++ mean?
+
+# lab 3.1 powershell dns
+- link to powershell script: https://github.com/ryanm292002/SEC335ETHHACK/blob/main/week3/dns-resolver.ps1
+
+- `$hostid = 0..255` range from 0 to 255
+
+- `Select-Object Name," ",NameHost` selects only Name and NameHost line the ," ", just attempts to add a space 
