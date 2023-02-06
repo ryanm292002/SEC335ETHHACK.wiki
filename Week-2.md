@@ -58,6 +58,12 @@ FPING
 
 - `sudo nmap -sV 10.0.17.57 -p 3389` scan with sV which adds version info
 
+- `sudo nmap 10.0.17.57 -p 1-6000` targets tcp ports 1-6000 and says which are open
+
+- `sudo nmap -sV 10.0.17.57 -p 3389,135,139,445` targets certain ports and gives state and version info
+
+- `sudo nmap -A 10.0.17.57 -p 3389,135,139,445` runs OS Detection, Version Detection, Script Scanning and traceroute against the ports 
+
 # Activity 2.1 reflection
 
 Learn the cut command : could definitely help with filtering down grep even more
