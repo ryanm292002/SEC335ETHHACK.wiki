@@ -42,7 +42,21 @@ FPING
 
 # 2.2 Lab Technical
 
+- INSTRUCTIONS:
+1. Determine your Windows 10 IP address (.131 in the example)
+2. Ping Windows 10 from Kali (it should fail)
+3. Ping Kali from Windows 10 (it should work) Use the 10.0.17.x address!
+4. Wireshark on eth0 (not wg0) using a capture filter for your windows host ip address
+5. nmap against tcp/9999
+6. results indicate filtered
+
+- PHOTO:
+![image](https://user-images.githubusercontent.com/71150667/216876922-9d4d6b07-c7af-48c5-b64d-1f560dceaabb.png)
+
+
 - `sudo nmap 10.0.17.57 -p 3389` scan rdp tcp port against a system with 10.0.17.57 address
+
+- `sudo nmap -sV 10.0.17.57 -p 3389` scan with sV which adds version info
 
 # Activity 2.1 reflection
 
@@ -54,5 +68,3 @@ there are tons of other options for both fping and nmap, if I just know the impo
 
 fping differs from ping in the fact you can do alot more with fping. fpings main draw is being able to ping multiple hosts at a time either hosts you give or from a text file. fping is meant to be parsed through so itll be alot easier to organize through the results rather than with ping. 
 
-# 2.2 Reflection
-aa
