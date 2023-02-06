@@ -74,3 +74,6 @@ there are tons of other options for both fping and nmap, if I just know the impo
 
 fping differs from ping in the fact you can do alot more with fping. fpings main draw is being able to ping multiple hosts at a time either hosts you give or from a text file. fping is meant to be parsed through so itll be alot easier to organize through the results rather than with ping. 
 
+# Lab Reflection
+These labs were tough but definitely not as hard as doing the one liners with grep and awk in class. I definitely struggled with the activity a lot more. NMAP seems pretty simple and following the cheat sheet I have on my page seem to be of great help for having the options quickly for one liners.
+
