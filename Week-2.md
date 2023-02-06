@@ -42,6 +42,8 @@ FPING
 
 # 2.2 Lab Technical
 
+- `sudo nmap 10.0.17.57 -p 3389` scan rdp tcp port against a system with 10.0.17.57 address
+
 # Activity 2.1 reflection
 
 Learn the cut command : could definitely help with filtering down grep even more
