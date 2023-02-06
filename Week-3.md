@@ -22,7 +22,7 @@ https://github.com/ryanm292002/SEC335ETHHACK/blob/main/week3/dns-resolver.sh
 - grep ‘similar part of line that contains data you need’ = output lines with only whatever you put in ‘ ‘ <br>
 **Cut**
 - d “ “ = d is used to specify a specific delimiter to focus the cut on when cutting out a field (-f) “ “ - - (space in between quotes) was the delimiter, a blank is basically using a space in between fields as the cut delimiter
-- f2 = what field to focus on, both the ips were in the second field so I cut out that field which displays it
+- f2 = what field to focus on, both the ips were in the second field so I cut out that field which displays it <br>
 **Awk**
 - awk ‘x[$0]++’ = removes any duplicate lines, both lines had the same ip so this cut one of them out. 
 
