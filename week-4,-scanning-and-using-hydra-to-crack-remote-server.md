@@ -1,4 +1,4 @@
-# activity 4.1
+** activity 4.1**
 
 # RECON <br>
 - Target for this activity is 10.0.5.23
@@ -10,17 +10,18 @@
 
 # NMAPtoCSV
 
-- Install nmaptocsv:
+- Install nmaptocsv: <br>
+`sudo apt update` <br>
+`sudo apt install python3-pip` <br>
+`sudo pip install nmaptocsv` <br>
 
+- Run NMAP with output to textfile <br>
+`TARGET=10.0.5.23; sudo nmap -sT -sV --top-ports=100 $TARGET -Pn -oG top100.txt`
 
+- Run nmaptoCSV command <br>
+`nmaptocsv -i top100.txt -d ","`
 
- 
-
-
-
-
-
-
+- Copy output and then you can go to a google sheets and paste the nmap info into the csv file
 
 
 
