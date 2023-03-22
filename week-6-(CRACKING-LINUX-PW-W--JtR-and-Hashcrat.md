@@ -78,3 +78,5 @@ Command Breakdown:
 
 
 # Password cracking reflection
+
+Using both these tools were interesting and went surprisingly well. I think hash Cat seemed to have more advantages over JtR but either or would be helpful in a toolkit. 
