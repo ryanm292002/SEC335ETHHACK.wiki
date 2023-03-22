@@ -41,12 +41,12 @@ HASHED SALT+PW:
 [humpty dumpty](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit)
 
 ## using JtR
-`cd /usr/share/wordlists`
-`ls`
-`gunzip rockyou.txt`
-`cd`
-`cd week6`
-`john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt`
+<br> `cd /usr/share/wordlists`
+<br> `ls`
+<br> `gunzip rockyou.txt`
+<br> `cd`
+<br> `cd week6`
+<br> `john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt`
 
 
 
