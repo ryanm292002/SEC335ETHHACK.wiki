@@ -41,14 +41,39 @@ HASHED SALT+PW:
 [humpty dumpty](https://docs.google.com/document/d/17-ERdx_iSediJ5KGIssLKTu-MXLyy0Qm1xA8I12Da2Q/edit)
 
 ## using JtR
-<br> `cd /usr/share/wordlists`
+`cd /usr/share/wordlists`
 <br> `ls`
 <br> `gunzip rockyou.txt`
 <br> `cd`
 <br> `cd week6`
 <br> `john unshadowed.txt -wordlist:/usr/share/wordlists/rockyou.txt`
 
+![image](https://user-images.githubusercontent.com/71150667/226814513-f678d1ec-6095-4a6e-94cb-f13de01d9e50.png)
 
+- View JtR PWs: `john unshadowed.txt --show`
+
+## Reverse Engineering the shadow file using python
+`ssh peregrin.took@10.0.5.21`
+ <br> `#pass=28Peregrin`
+ <br> `sudo -i`
+ <br> `cat /etc/shadow | grep peregrin.took`
+ <br> `exit`
+ <br> `exit`
+ <br> `cat peregrin.shadow.txt `
+ <br> `python3 -c "from passlib.hash import sha512_crypt `
+ <br> `print(sha512_crypt.hash('galadrielarwen111',rounds=1000,salt='qIWlkSUTixsoFc/H'))"`  
+
+## HASHCAT 👍 
+
+Command: 
+`hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /usr/share/wordlists/rockyou.txt`
+
+Command Breakdown:
+`-m 1800`: This option specifies the hash type that will be cracked, which in this case is the SHA-512crypt hash algorithm with a custom format used by some Linux systems (hash mode 1800).
+<br> `-a 0`: This option specifies the attack mode that will be used to crack the hashes, which in this case is a dictionary attack (attack mode 0). In a dictionary attack, hashcat will use a list of words from a wordlist to try and match the password hash.
+<br> `-o cracked.txt`: This option specifies the name of the output file where the cracked passwords will be saved. 
+<br> `unshadowed.txt`: This is the name of the file containing the password hashes that will be cracked.  (typically created by combining the /etc/passwd and /etc/shadow files from a Linux system.)
+<br> `/usr/share/wordlists/rockyou.txt`: This is the path to the wordlist file that will be used for the dictionary attack.
 
 
 
