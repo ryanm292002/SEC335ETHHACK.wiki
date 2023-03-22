@@ -12,10 +12,10 @@ DEL 3.  Let's see if we can get a little more information on your website such a
 
 ## WORDLIST (MAKING WORDLIST VIA CEWL)
 
-`cewl -d 1 -v http://10.0.5.21/bios/frodo -w frodoPass.txt`
-`cewl -d 1 -v http://10.0.5.21/bios/pippin -w pippinPass.txt`
-`cewl -d 1 -v http://10.0.5.21/bios/bilbo -w bilboPass.txt`
-`cewl -d 1 -v http://10.0.5.21/bios/samwise -w samwisePass.txt`
+`cewl -d 1 -v http://10.0.5.21/bios/frodo -w frodoPass.txt` <br>
+`cewl -d 1 -v http://10.0.5.21/bios/pippin -w pippinPass.txt` <br>
+`cewl -d 1 -v http://10.0.5.21/bios/bilbo -w bilboPass.txt` <br>
+`cewl -d 1 -v http://10.0.5.21/bios/samwise -w samwisePass.txt` <br>
 
 **COMMAND BREAKDOWN** <br>
 `-d 1`: This option specifies the depth of the spidering, which is set to 1 level deep. The tool will only extract words from the initial URL provided, and not follow any links it finds on the page. <br>
