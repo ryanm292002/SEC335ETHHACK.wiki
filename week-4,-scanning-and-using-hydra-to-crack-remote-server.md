@@ -72,5 +72,8 @@ on the cupcake website, go to server status report and the url relates to cgi-bi
 <br> `<Elevate to firefart>`
 <br> `mv /tmp/passwd.bak /etc/passwd`
 
+![image](https://user-images.githubusercontent.com/71150667/226811875-46f264d1-5448-445e-b455-73c4f12353d8.png)
+
 
 # 4.1 reflection
+I liked how we did the lab as a big class in week 4, the lab was long and I think doing it together definitely helped me grasp the concepts.
