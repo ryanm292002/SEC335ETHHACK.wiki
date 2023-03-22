@@ -17,11 +17,11 @@ DEL 3.  Let's see if we can get a little more information on your website such a
 `cewl -d 1 -v http://10.0.5.21/bios/bilbo -w bilboPass.txt`
 `cewl -d 1 -v http://10.0.5.21/bios/samwise -w samwisePass.txt`
 
-**COMMAND BREAKDOWN**
-"-d 1": This option specifies the depth of the spidering, which is set to 1 level deep. The tool will only extract words from the initial URL provided, and not follow any links it finds on the page.
-"-v": This option enables verbose output, which means that the tool will provide additional information about its progress as it runs.
-"http://10.0.5.21/bios/frodo": This is the URL of the target website that the tool will spider.
-"-w frodoPass.txt": This option specifies the name of the output file where the generated wordlist will be saved. In this case, the file will be named "frodoPass.txt".
+**COMMAND BREAKDOWN** <br>
+`-d 1`: This option specifies the depth of the spidering, which is set to 1 level deep. The tool will only extract words from the initial URL provided, and not follow any links it finds on the page. <br>
+`-v`: This option enables verbose output, which means that the tool will provide additional information about its progress as it runs. <br>
+`http://10.0.5.21/bios/frodo`: This is the URL of the target website that the tool will spider. <br>
+`-w frodoPass.txt`: This option specifies the name of the output file where the generated wordlist will be saved. In this case, the file will be named `frodoPass.txt` 
 
 ## MANGLING THE WORDLIST (changes up the wordlist in various ways that are similar to passwords)
 
