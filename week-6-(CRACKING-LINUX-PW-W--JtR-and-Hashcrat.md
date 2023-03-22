@@ -5,7 +5,7 @@
 - install seclists (smaller password lists other than rockyou): <br>
 `sudo apt-get install seclists`
 
-elevated login @ target: <br>
+elevated login @ target:
 <br> `ssh peregrin.took@10.0.5.21`
 <br> `#pass=28Peregrin`
 <br> `id`
