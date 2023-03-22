@@ -61,3 +61,4 @@ Deliverable 5.  For at least 3 shire staff, bypass authentication on the protect
 
 
 # lab reflection
+This lab was tough because I didnt know how to use hydra (password cracking=slow on vms) other than that it was cool to see a password cracker in action and work based off wordlists I made. 
