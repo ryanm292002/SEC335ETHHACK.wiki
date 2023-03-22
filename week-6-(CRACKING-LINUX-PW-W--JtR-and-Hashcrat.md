@@ -11,6 +11,8 @@ elevated login @ target:
 <br> `id`
 <br> `sudo -i`
 
+## Grabbing hashes
+`tail -n 3 /etc/passwd`
 
 
 
