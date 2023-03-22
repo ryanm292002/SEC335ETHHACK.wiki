@@ -1,14 +1,16 @@
-** activity 4.1**
+# activity 4.1
 
-# RECON <br>
+## RECON <br>
 - Target for this activity is 10.0.5.23
 
-- Scan target, check top 100 port, see which are listening, which are open: <br>
-![image](https://user-images.githubusercontent.com/71150667/219497333-2b2dcb3a-6f23-4063-a6d5-6ea953916883.png) <br>
-- Do another scan with a version detection on ports found: <br>
-![image](https://user-images.githubusercontent.com/71150667/219497259-49ce8862-4115-48c5-8745-2509a4885971.png)
+`sudo nmap 10.0.5.23 -A -sV` <br>
+`sudo nmap 10.0.5.23 -Pn -sV -p 1-100 `
 
-# NMAPtoCSV
+Ports 22 and 80 are open. <br>
+OpenSSH version 5.3 (protocol 2.0) was detected on port 22. <br>
+Apache version 2.2.15 (CentOS 6.2) was detected on port 80. 
+
+## NMAPtoCSV
 
 - Install nmaptocsv: <br>
 `sudo apt update` <br>
@@ -22,6 +24,11 @@
 `nmaptocsv -i top100.txt -d ","`
 
 - Copy output and then you can go to a google sheets and paste the nmap info into the csv file
+
+## Vulnerability detection 
+
+using what we found so far we could determine some possible vulnerabilites (use google/ exploitdb) 
+on the cupcake website, go to server status report and the url relates to cgi-bin. we searched for cgi-bin vulnerabilities
 
 
 
